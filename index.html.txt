@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mon serveur FiveM</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+  <h1>Bienvenue sur mon serveur RP</h1>
+  <p>IP : 127.0.0.1</p>
+  <a href="https://discord.gg/tondiscord">Rejoindre Discord</a>
+</body>
+</html>
